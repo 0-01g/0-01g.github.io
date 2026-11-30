@@ -526,8 +526,16 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
 .sec-head h2 .en,.sec-head h2 .kr{word-spacing:normal!important}
 
 /* 경력: 기간 · 소속 · 직책 한 줄씩만 */
-#career .index .row{grid-template-columns:minmax(0,2.2fr) minmax(0,9fr);padding:13px 0}
-@media (max-width:760px){#career .index .row{grid-template-columns:7.6rem minmax(0,1fr);gap:0 14px;padding:12px 0}#career .index .row .k{font-size:.74rem}}
+#career .career-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:start;margin-top:clamp(2.5rem,5vw,4rem)}
+#career .career-grid .index{margin-top:0;border-top:1px solid var(--line)}
+#career .career-grid .edu .mono:first-child{margin-top:0}
+#career .bring{margin-top:clamp(3rem,6vw,5rem)}
+#career .index .row{grid-template-columns:7.4rem minmax(0,1fr);gap:0 24px;padding:9px 0;align-items:baseline}
+#career .index .row .v{font-size:.95rem;line-height:1.7}
+#career .index .row .k{font-size:.74rem}
+@media (min-width:861px){#career .bring .skills{grid-template-columns:repeat(3,minmax(0,1fr))}#career .bring .skill{padding-right:24px}}
+@media (max-width:860px){#career .career-grid{grid-template-columns:1fr;gap:48px}}
+@media (max-width:760px){#career .index .row{grid-template-columns:7.6rem minmax(0,1fr);gap:0 14px;padding:9px 0}}
 @media (max-width:420px){#career .index .row{grid-template-columns:1fr;gap:3px}}
 .big .mbr{display:none}
 @media (max-width:760px){.hero-essay{display:none!important}.big .mbr{display:inline}.big{font-size:min(1.3rem,calc((100vw - 40px)/19.6))!important}}
@@ -692,7 +700,10 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
 <section id="career" aria-labelledby="car-t">
   <div class="wrap">
     <div class="sec-head"><p class="mono">06 — Career</p><h2 id="car-t"><span class="en">Twenty-two years</span>22년 6개월의 주방<span class="kr">2003년 신라호텔 콜드 파트에서 시작했습니다</span></h2></div>
-    <div class="index">
+    <div class="career-grid">
+      <div class="exp">
+        <p class="mono" style="margin:0 0 14px">Experience</p>
+        <div class="index">
       <div class="row"><span class="k">2025.10 – 2026</span><span class="v">로리스 더 프라임 립 서울 · 총괄 셰프</span></div>
       <div class="row"><span class="k">2023.08 – 2025.05</span><span class="v">당크디자인하우스 보스켓 · 헤드 셰프</span></div>
       <div class="row"><span class="k">2020.12 – 2023.06</span><span class="v">지엘어소시에이츠 · F&amp;B 본부장</span></div>
@@ -703,19 +714,8 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
       <div class="row"><span class="k">2014.03 – 2016.11</span><span class="v">건축집단 MA · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span></div>
       <div class="row"><span class="k">2011.11 – 2013.11</span><span class="v">갤러리시몬 · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span></div>
       <div class="row"><span class="k">2008.12 – 2011.09</span><span class="v">마이첼시 · 헤드 셰프</span></div>
-      <div class="row"><span class="k">2003.11 – 2008.12</span><span class="v">신라호텔 · 라스트라다 · 베네세레 (콜드 파트 → 파트장)</span></div>
+      <div class="row"><span class="k">2003.11 – 2008.12</span><span class="v">신라호텔 · 라스트라다 · 베네세레</span></div>
     </div>
-    <div class="two">
-      <div>
-        <p class="mono" style="margin:0 0 14px">What I bring</p>
-        <div class="skills">
-          <div class="skill"><h3>하이엔드 육류</h3><p>프라임 립 저온 로스팅·숙성, 생선·육류 드라이에이징</p></div>
-          <div class="skill"><h3>수제 공정</h3><p>햄·베이컨·파테 등 샤퀴테리, 달걀 생면, 젤라또</p></div>
-          <div class="skill"><h3>매장 오픈</h3><p>상권 분석, 콘셉트·메뉴 기획, 주방 레이아웃·설비</p></div>
-          <div class="skill"><h3>R&amp;D·표준화</h3><p>14개 지점 메뉴 개발·QC, 매뉴얼·레시피 전수</p></div>
-          <div class="skill"><h3>VIP·행사 다이닝</h3><p>관공서 공식 행사, VIP 케이터링, 대관 맞춤 코스</p></div>
-          <div class="skill"><h3>원가·팀 운영</h3><p>수율·원가율 관리, 공정 효율화, 위생·안전, 팀 교육</p></div>
-        </div>
       </div>
       <div class="edu">
         <p class="mono" style="margin:0 0 14px">Education</p>
@@ -723,6 +723,17 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
         <p class="mono" style="margin:28px 0 14px">Activities</p>
         <ul><li>신세계문화센터 요리 강의</li><li>도시장터 ‘마르쉐’ 농부 협업</li><li>공공빌라 프로젝트 협업</li><li>기업·기관 프리미엄 쿠킹 클래스</li></ul>
       </div>
+    </div>
+    <div class="bring">
+      <p class="mono" style="margin:0 0 14px">What I bring</p>
+      <div class="skills">
+          <div class="skill"><h3>하이엔드 육류</h3><p>프라임 립 저온 로스팅·숙성, 생선·육류 드라이에이징</p></div>
+          <div class="skill"><h3>수제 공정</h3><p>햄·베이컨·파테 등 샤퀴테리, 달걀 생면, 젤라또</p></div>
+          <div class="skill"><h3>매장 오픈</h3><p>상권 분석, 콘셉트·메뉴 기획, 주방 레이아웃·설비</p></div>
+          <div class="skill"><h3>R&amp;D·표준화</h3><p>14개 지점 메뉴 개발·QC, 매뉴얼·레시피 전수</p></div>
+          <div class="skill"><h3>VIP·행사 다이닝</h3><p>관공서 공식 행사, VIP 케이터링, 대관 맞춤 코스</p></div>
+          <div class="skill"><h3>원가·팀 운영</h3><p>수율·원가율 관리, 공정 효율화, 위생·안전, 팀 교육</p></div>
+        </div>
     </div>
   </div>
 </section>
