@@ -525,29 +525,10 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
 .lat{letter-spacing:-.01em!important;word-spacing:0!important}
 .sec-head h2 .en,.sec-head h2 .kr{word-spacing:normal!important}
 
-/* 경력: 범위·변화는 접어 두고 화살표로 펼침 */
-.index .row:not(.hdr){position:relative;padding-right:44px}
-.index .row .d{display:none}
-.index .row.open .d{display:block;grid-column:2/-1;grid-row:2;padding:4px 0 6px}
-.index .row .tgl{position:absolute;right:0;top:10px;width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink2);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.index .row .tgl svg{transition:transform .3s}
-.index .row .tgl:hover,.index .row .tgl:focus-visible{border-color:var(--ink);color:var(--ink)}
-.index .row.open .tgl{background:var(--accent);border-color:var(--accent);color:var(--ink)}
-.index .row.open .tgl svg{transform:rotate(180deg)}
-.index .row:not(.hdr){cursor:pointer}
-.row.hdr .hd3{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.row.hdr{padding-right:0}
-.tgl-all{font:inherit;letter-spacing:inherit;color:var(--ink2);background:none;border:0;padding:0;cursor:pointer;border-bottom:1px solid var(--line)}
-.tgl-all:hover{color:var(--ink);border-bottom-color:var(--accent)}
-@media (max-width:760px){
-  .index .row.open .d{grid-column:1;grid-row:auto}
-  .row.hdr{display:grid}
-  .row.hdr>span:not(.hd3){display:none}
-  .row.hdr{grid-template-columns:1fr}
-  .row.hdr .hd3>span{display:none}
-  .row.hdr .hd3{justify-content:flex-end}
-  .index .row .v{padding-right:4px}
-}
+/* 경력: 기간 · 소속 · 직책 한 줄씩만 */
+#career .index .row{grid-template-columns:minmax(0,2.2fr) minmax(0,9fr);padding:13px 0}
+@media (max-width:760px){#career .index .row{grid-template-columns:7.6rem minmax(0,1fr);gap:0 14px;padding:12px 0}#career .index .row .k{font-size:.74rem}}
+@media (max-width:420px){#career .index .row{grid-template-columns:1fr;gap:3px}}
 .big .mbr{display:none}
 @media (max-width:760px){.hero-essay{display:none!important}.big .mbr{display:inline}.big{font-size:min(1.3rem,calc((100vw - 40px)/19.6))!important}}
 /* 모바일: 첫 화면 소개 글자 키움 */
@@ -712,20 +693,19 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
   <div class="wrap">
     <div class="sec-head"><p class="mono">06 — Career</p><h2 id="car-t"><span class="en">Twenty-two years</span>22년 6개월의 주방<span class="kr">2003년 신라호텔 콜드 파트에서 시작했습니다</span></h2></div>
     <div class="index">
-      <div class="row hdr mono"><span aria-hidden="true">기간</span><span aria-hidden="true">소속 · 직책</span><span class="hd3"><span aria-hidden="true">맡은 범위 <i class="lg"></i> 만든 변화</span><button type="button" class="tgl-all" id="tglAll" aria-pressed="false">모두 펼치기</button></span></div>
-      <div class="row"><span class="k">2025.10 – 2026</span><span class="v">로리스 더 프라임 립 서울 · 총괄 셰프</span><span class="d"><span class="sc">대형 메인 키친 통솔, 프라임 립 저온 로스팅·숙성 공정 관리</span><span class="rs">글로벌 레시피·매뉴얼 표준화, 원가율 분석과 식자재 수율 최적화, 파트별 공정 효율화로 운영 안정화</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2023.08 – 2025.05</span><span class="v">당크디자인하우스 보스켓 · 헤드 셰프</span><span class="d"><span class="sc">대관 행사 오퍼레이션 리드, VIP 맞춤 프리미엄 코스 기획·진행</span><span class="rs">팀원 교육으로 조리 품질 표준화, 수율·원가율 관리</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2020.12 – 2023.06</span><span class="v">지엘어소시에이츠 · F&amp;B 본부장</span><span class="d"><span class="sc">마켓+캐주얼 다이닝 복합공간 기획·오픈 전 과정, 해외 수입 식품 발굴·마켓 입점</span><span class="rs">통합 오퍼레이션 프로세스 구축, 농업법인 협업으로 지역 농산물 메뉴 개발·원가 효율화, 드라이에이징·샤퀴테리 R&amp;D</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2019.12 – 2020.07</span><span class="v">쿱한남 · 헤드 셰프</span><span class="d"><span class="sc">한남동 신규 매장 오픈, 주방 설비 레이아웃·기물·인프라 총괄</span><span class="rs">상권 맞춤 시그니처 메뉴 개발, 오픈 초기 오퍼레이션 세팅, 팀 교육으로 품질 표준화</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2018.03 – 2019.10</span><span class="v">푸드홀릭스 · R&amp;D 총괄 셰프</span><span class="d"><span class="sc">14개 전 지점 메뉴 R&amp;D·QC, 공유주방 ‘개러지키친’ 총괄</span><span class="rs">전 지점 매뉴얼 표준화와 레시피 전수, 입점 브랜드별 주방 동선·조리 프로세스 컨설팅</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2017.03 – 2018.01</span><span class="v">도미닉 · 헤드 셰프</span><span class="d"><span class="sc">제철 시즌 메뉴·시그니처 코스, 주방 동선·사입·수율 관리</span><span class="rs">시즌 메뉴의 원가율 분석과 조리 효율화로 수익성 개선</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2012.11 – 2016.12</span><span class="v">그람모키친 · 오너 셰프</span><span class="d"><span class="sc">매장 운영 전반(손익·마케팅·서비스)과 키친 총괄</span><span class="rs">외부 브랜드 메뉴 컨설팅·레시피 전수, 기업·기관 쿠킹 클래스 운영, 매체 소개 30여 회 · <a href="#grammo">아카이브</a></span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2014.03 – 2016.11</span><span class="v">건축집단 MA · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span><span class="d"><span class="sc">브랜드 콘셉트 메뉴 개발, 주방 동선·사입·원가 관리</span><span class="rs">표준 레시피 구축, 팀 역량 교육과 역할 배분으로 주방 운영 안정화</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2011.11 – 2013.11</span><span class="v">갤러리시몬 · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span><span class="d"><span class="sc">프라이빗 코스 메뉴 기획과 주방 운영</span><span class="rs">관공서 오프닝 행사·VIP 의전 맞춤 코스 기획과 현장 집행</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2008.12 – 2011.09</span><span class="v">마이첼시 · 헤드 셰프</span><span class="d"><span class="sc">홍석천 대표의 4번째 레스토랑 신규 오픈 총괄, 주방 설비 레이아웃</span><span class="rs">메뉴 라인업·시그니처 확립, 사입·원가·인력 교육으로 오퍼레이션 안정화</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2006.11 – 2008.12</span><span class="v">베네세레 · 이탈리안 파트장</span><span class="d"><span class="sc">생면 파스타, 수제 젤라또, 샤퀴테리, 생선·육류 드라이에이징</span><span class="rs">전 파트 조리 프로세스 세팅과 팀 업무 흐름 조정</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2004.07 – 2006.10</span><span class="v">라스트라다 · 파트장</span><span class="d"><span class="sc">콜드·핫 파트를 아우르는 이탈리안 전 메뉴</span><span class="rs">조리 공정과 플레이팅의 균일한 품질 관리</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-      <div class="row"><span class="k">2003.11 – 2004.06</span><span class="v">신라호텔 · 콜드 파트</span><span class="d"><span class="sc">첫 주방, 호텔 콜드 파트</span></span><button type="button" class="tgl" aria-expanded="false" aria-label="맡은 범위와 만든 변화 보기"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="row"><span class="k">2025.10 – 2026</span><span class="v">로리스 더 프라임 립 서울 · 총괄 셰프</span></div>
+      <div class="row"><span class="k">2023.08 – 2025.05</span><span class="v">당크디자인하우스 보스켓 · 헤드 셰프</span></div>
+      <div class="row"><span class="k">2020.12 – 2023.06</span><span class="v">지엘어소시에이츠 · F&amp;B 본부장</span></div>
+      <div class="row"><span class="k">2019.12 – 2020.07</span><span class="v">쿱한남 · 헤드 셰프</span></div>
+      <div class="row"><span class="k">2018.03 – 2019.10</span><span class="v">푸드홀릭스 · R&amp;D 총괄 셰프</span></div>
+      <div class="row"><span class="k">2017.03 – 2018.01</span><span class="v">도미닉 · 헤드 셰프</span></div>
+      <div class="row"><span class="k">2012.11 – 2016.12</span><span class="v">그람모키친 · 오너 셰프</span></div>
+      <div class="row"><span class="k">2014.03 – 2016.11</span><span class="v">건축집단 MA · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span></div>
+      <div class="row"><span class="k">2011.11 – 2013.11</span><span class="v">갤러리시몬 · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span></div>
+      <div class="row"><span class="k">2008.12 – 2011.09</span><span class="v">마이첼시 · 헤드 셰프</span></div>
+      <div class="row"><span class="k">2006.11 – 2008.12</span><span class="v">베네세레 · 이탈리안 파트장</span></div>
+      <div class="row"><span class="k">2004.07 – 2006.10</span><span class="v">라스트라다 · 파트장</span></div>
+      <div class="row"><span class="k">2003.11 – 2004.06</span><span class="v">신라호텔 · 콜드 파트</span></div>
     </div>
     <div class="two">
       <div>
@@ -1180,17 +1160,6 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
   }
   addEventListener('hashchange',route); addEventListener('scroll',onScroll,{passive:true});
   route();
-})();
-</script>
-<script>
-(function(){
-  var rows=[].slice.call(document.querySelectorAll('#career .row:not(.hdr)')), all=document.getElementById('tglAll');
-  function set(r,on){ r.classList.toggle('open',on); var b=r.querySelector('.tgl'); if(b){ b.setAttribute('aria-expanded',on?'true':'false'); b.setAttribute('aria-label',on?'맡은 범위와 만든 변화 접기':'맡은 범위와 만든 변화 보기'); } }
-  function sync(){ var every=rows.every(function(r){return r.classList.contains('open');}); if(all){ all.textContent=every?'모두 접기':'모두 펼치기'; all.setAttribute('aria-pressed',every?'true':'false'); } }
-  rows.forEach(function(r){
-    r.addEventListener('click',function(e){ if(e.target.closest('a')) return; set(r,!r.classList.contains('open')); sync(); });
-  });
-  if(all) all.addEventListener('click',function(){ var every=rows.every(function(r){return r.classList.contains('open');}); rows.forEach(function(r){set(r,!every);}); sync(); });
 })();
 </script>
 <script>
