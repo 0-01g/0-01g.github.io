@@ -265,6 +265,15 @@ body.reading .hero, body.reading main, body.reading #contact{display:none}
 .r-fig figcaption{margin-top:10px}
 .coda{border-top:1px solid var(--ink);padding-top:18px}
 .coda-text{font-size:clamp(1.25rem,1.9vw,1.55rem)!important;line-height:1.75!important;color:var(--ink)!important}
+
+/* Plates 갤러리 */
+.plates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(14px,2vw,28px);row-gap:clamp(28px,3.5vw,44px);margin-top:clamp(2.5rem,5vw,4rem)}
+.pl{margin:0}.pl .ph{overflow:hidden;background:var(--soft);aspect-ratio:4/5}
+.pl img{width:100%;height:100%;object-fit:cover;display:block}
+.pl figcaption{display:grid;grid-template-columns:2.4em 1fr;margin-top:12px;font-size:.95rem;line-height:1.5}
+.pl figcaption .mono{padding-top:.2em}
+@media(max-width:900px){.plates{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.row .v .sub{display:block;margin-top:2px;font-size:.8rem;line-height:1.5;color:var(--ink2);font-weight:400}
 .sign{margin:1.6em 0 0}
 .r-note{margin-top:2.4em!important;font-family:var(--kr)!important;font-size:.85rem!important;color:var(--ink3)!important;line-height:1.6!important}
 .r-end{display:flex;flex-wrap:wrap;gap:10px;margin-top:2rem}
@@ -602,7 +611,7 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
     <div class="hero-foot mono">
       <p>22 years in the kitchen</p>
       <p class="c"><a href="#about">Scroll ↓</a></p>
-      <p class="r">@0.01g_</p>
+      <p class="r">@gnalog_</p>
     </div>
   </div>
 </section>
@@ -660,9 +669,29 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
   </div>
 </section>
 
+<section id="plates" aria-labelledby="pl-t" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><p class="mono">04 — Plates</p><h2 id="pl-t"><span class="en">More from the pass</span>주방에서 나온 접시들<span class="kr">파스타, 육류, 해산물, 디저트. 현장에서 직접 찍은 열두 장</span></h2></div>
+    <div class="plates">
+<figure class="pl rv"><div class="ph"><img src="img/plates/octopus-spaghetti.jpg" alt="올리브와 방울토마토를 곁들인 문어 스파게티" loading="lazy"></div><figcaption><span class="mono">01</span>문어 스파게티</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/linguine.jpg" alt="바질을 올린 토마토 소스 링귀네" loading="lazy"></div><figcaption><span class="mono">02</span>링귀네</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/prime-rib.jpg" alt="프라임 립과 그레이비, 요크셔푸딩" loading="lazy"></div><figcaption><span class="mono">03</span>프라임 립</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/dry-aged-beef.jpg" alt="숙성고 랙에서 숙성 중인 소고기" loading="lazy"></div><figcaption><span class="mono">04</span>드라이에이징 비프</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/lobster-seafood.jpg" alt="랍스터와 조개를 담은 해산물 접시" loading="lazy"></div><figcaption><span class="mono">05</span>랍스터 해산물 접시</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/duck-breast.jpg" alt="로제로 구운 오리 가슴살" loading="lazy"></div><figcaption><span class="mono">06</span>오리 가슴살</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/steak-mustard.jpg" alt="머스터드 씨앗을 올린 스테이크" loading="lazy"></div><figcaption><span class="mono">07</span>스테이크</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/caviar-tartare.jpg" alt="화이트 소스 위에 올린 캐비어 타르타르" loading="lazy"></div><figcaption><span class="mono">08</span>캐비어 타르타르</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/octopus-salad.jpg" alt="올리브와 셀러리를 곁들인 문어 샐러드" loading="lazy"></div><figcaption><span class="mono">09</span>문어 샐러드</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/basque-cheesecake.jpg" alt="갓 구운 바스크 치즈케이크" loading="lazy"></div><figcaption><span class="mono">10</span>바스크 치즈케이크</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/creme-brulee.jpg" alt="캐러멜라이즈한 크렘 브륄레" loading="lazy"></div><figcaption><span class="mono">11</span>크렘 브륄레</figcaption></figure>
+<figure class="pl rv"><div class="ph"><img src="img/plates/mussels.jpg" alt="허브 샐러드를 올린 홍합 요리" loading="lazy"></div><figcaption><span class="mono">12</span>홍합 요리</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section id="archive" class="arch" aria-labelledby="arch-t">
   <div class="wrap">
-    <div class="sec-head"><p class="mono">04 — Archive</p><h2 id="arch-t"><span class="en">Grammo Kitchen, 2012–2016</span>그람모, 그램의 부엌<span class="kr">그람모는 이탈리아어로 ‘그램’입니다</span></h2></div>
+    <div class="sec-head"><p class="mono">05 — Archive</p><h2 id="arch-t"><span class="en">Grammo Kitchen, 2012–2016</span>그람모, 그램의 부엌<span class="kr">그람모는 이탈리아어로 ‘그램’입니다</span></h2></div>
     <div class="arch-grid">
       <p class="arch-lead rv">2012년 겨울, 연남동 주택가에 테이블 세 개짜리 부엌을 열었습니다. 메뉴판 없이 그날 들어온 재료로 요리하고, 빵을 굽고, 잼을 끓이고, 사람들을 가르쳤습니다. ‘0.01g’이라는 이름보다 먼저, 그램 단위의 감각을 키운 4년입니다.</p>
       <div class="arch-side rv">
@@ -680,40 +709,40 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
 
 <section id="notes" class="notes" aria-labelledby="notes-t">
   <div class="wrap">
-    <div class="sec-head"><p class="mono">05 — Sense Notes</p><h2 id="notes-t"><span class="en">Outside the kitchen</span>주방 밖의 감각<span class="kr">35mm 필름으로 도시의 빛을 찍고, 매일 한 잔의 커피를 감각평가 노트로 남깁니다</span></h2></div>
+    <div class="sec-head"><p class="mono">06 — Sense Notes</p><h2 id="notes-t"><span class="en">Outside the kitchen</span>주방 밖의 감각<span class="kr">35mm 필름으로 도시의 빛을 찍고, 매일 한 잔의 커피를 감각평가 노트로 남깁니다</span></h2></div>
     <div class="notes-ctrl"><button type="button" class="nbtn" id="prev" aria-label="이전 사진">←</button><button type="button" class="nbtn" id="next" aria-label="다음 사진">→</button></div>
   </div>
   <div class="strip" id="strip" tabindex="0" aria-label="감각 노트 사진 모음">
-    <figure class="note"><img src="img/note_truck.jpg" alt="햇빛이 드는 거리의 크림색 카페 트레일러와 지나가는 남자" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_beans.jpg" alt="에티오피아 워시드 원두 봉투와 원두 카드" loading="lazy"><figcaption><span class="cap-top mono"><span>Today’s cup</span><a href="https://www.instagram.com/choikomhit/">@choikomhit</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_stream.jpg" alt="청계천 돌담 아래를 걷는 사람과 초록 수풀" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_wine.jpg" alt="벽에 기대 줄지어 선 내추럴 와인 병들과 손글씨 간판" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_glass.jpg" alt="색 견본이 그려진 시음 잔에 담긴 호박색 음료" loading="lazy"><figcaption><span class="cap-top mono"><span>Tasting</span><a href="https://www.instagram.com/choikomhit/">@choikomhit</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_bridge.jpg" alt="하늘을 향해 이어지는 붉은 아치의 보행교" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_storefront.jpg" alt="열린 카페 매장 앞을 빠르게 지나가 흐릿하게 찍힌 흰 셔츠의 남자" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_overpass.jpg" alt="고가도로 아래로 이어지는 산책로와 잔잔한 하천, 뭉게구름이 핀 푸른 하늘" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_bikes.jpg" alt="저녁 햇빛이 비스듬히 드는 골목을 자전거로 지나는 사람들" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
-    <figure class="note"><img src="img/note_riverpath.jpg" alt="하천 옆 자전거 도로를 따라 달리는 라이더들을 위에서 내려다본 모습" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_truck.jpg" alt="햇빛이 드는 거리의 크림색 카페 트레일러와 지나가는 남자" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_beans.jpg" alt="에티오피아 워시드 원두 봉투와 원두 카드" loading="lazy"><figcaption><span class="cap-top mono"><span>Today’s cup</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_stream.jpg" alt="청계천 돌담 아래를 걷는 사람과 초록 수풀" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_wine.jpg" alt="벽에 기대 줄지어 선 내추럴 와인 병들과 손글씨 간판" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_glass.jpg" alt="색 견본이 그려진 시음 잔에 담긴 호박색 음료" loading="lazy"><figcaption><span class="cap-top mono"><span>Tasting</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_bridge.jpg" alt="하늘을 향해 이어지는 붉은 아치의 보행교" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_storefront.jpg" alt="열린 카페 매장 앞을 빠르게 지나가 흐릿하게 찍힌 흰 셔츠의 남자" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_overpass.jpg" alt="고가도로 아래로 이어지는 산책로와 잔잔한 하천, 뭉게구름이 핀 푸른 하늘" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_bikes.jpg" alt="저녁 햇빛이 비스듬히 드는 골목을 자전거로 지나는 사람들" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
+    <figure class="note"><img src="img/note_riverpath.jpg" alt="하천 옆 자전거 도로를 따라 달리는 라이더들을 위에서 내려다본 모습" loading="lazy"><figcaption><span class="cap-top mono"><span>35mm film</span><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></span></figcaption></figure>
   </div>
 </section>
 
 <section id="career" aria-labelledby="car-t">
   <div class="wrap">
-    <div class="sec-head"><p class="mono">06 — Career</p><h2 id="car-t"><span class="en">Twenty-two years</span>22년 6개월의 주방<span class="kr">2003년 신라호텔 콜드 파트에서 시작했습니다</span></h2></div>
+    <div class="sec-head"><p class="mono">07 — Career</p><h2 id="car-t"><span class="en">Twenty-two years</span>22년 8개월의 주방<span class="kr">2003년 신라호텔 콜드 파트에서 시작했습니다</span></h2></div>
     <div class="career-grid">
       <div class="exp">
         <p class="mono" style="margin:0 0 14px">Experience</p>
         <div class="index">
-      <div class="row"><span class="k">2025.10 – 2026</span><span class="v">로리스 더 프라임 립 서울 · 총괄 셰프</span></div>
+      <div class="row"><span class="k">2025.10 – 2026.07</span><span class="v">로리스 더 프라임 립 서울 · 총괄 셰프<span class="sub">400평 메인 키친, 입사 후 매월 최고 매출</span></span></div>
       <div class="row"><span class="k">2023.08 – 2025.05</span><span class="v">당크디자인하우스 보스켓 · 헤드 셰프</span></div>
-      <div class="row"><span class="k">2020.12 – 2023.06</span><span class="v">지엘어소시에이츠 · F&amp;B 본부장</span></div>
-      <div class="row"><span class="k">2019.12 – 2020.07</span><span class="v">쿱한남 · 헤드 셰프</span></div>
-      <div class="row"><span class="k">2018.03 – 2019.10</span><span class="v">푸드홀릭스 · R&amp;D 총괄 셰프</span></div>
+      <div class="row"><span class="k">2020.12 – 2023.07</span><span class="v">지엘어소시에이츠 · F&amp;B 본부장</span></div>
+      <div class="row"><span class="k">2019.12 – 2020.11</span><span class="v">쿱한남 · 헤드 셰프</span></div>
+      <div class="row"><span class="k">2018.03 – 2019.11</span><span class="v">푸드홀릭스 · R&amp;D 총괄 셰프</span></div>
       <div class="row"><span class="k">2017.03 – 2018.01</span><span class="v">도미닉 · 헤드 셰프</span></div>
       <div class="row"><span class="k">2012.11 – 2016.12</span><span class="v">그람모키친 · 오너 셰프</span></div>
       <div class="row"><span class="k">2014.03 – 2016.11</span><span class="v">건축집단 MA · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span></div>
       <div class="row"><span class="k">2011.11 – 2013.11</span><span class="v">갤러리시몬 · 헤드 셰프<span class="tag mono" title="그람모키친 운영과 함께 진행">병행</span></span></div>
-      <div class="row"><span class="k">2008.12 – 2011.09</span><span class="v">마이첼시 · 헤드 셰프</span></div>
+      <div class="row"><span class="k">2008.12 – 2011.09</span><span class="v">마이첼시 · 헤드 셰프<span class="sub">홍석천 대표의 네 번째 레스토랑 신규 오픈 총괄</span></span></div>
       <div class="row"><span class="k">2003.11 – 2008.12</span><span class="v">신라호텔 · 라스트라다 · 베네세레</span></div>
     </div>
       </div>
@@ -741,7 +770,7 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
 
 <footer id="contact" class="contact">
   <div class="wrap">
-    <p class="mono" style="margin:0 0 24px">07 — Contact</p>
+    <p class="mono" style="margin:0 0 24px">08 — Contact</p>
     <p class="big-c rv">오래 가는 주방을<br>함께 만들겠습니다. <em>— 0.01g</em></p>
     <div class="paths" role="list" aria-label="문의 목적별 연락">
       <div class="path rv" role="listitem"><p class="mono pn">01 — 채용</p><h3>총괄 · 헤드셰프</h3><a class="essay-link" href="mailto:choibyungg0.01g@gmail.com?subject=%5B%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98%5D%20&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%B5%9C%EB%B3%91%EA%B5%AC%20%EC%85%B0%ED%94%84%EB%8B%98.%0A%0A%C2%B7%20%ED%9A%8C%EC%82%AC/%EB%A7%A4%EC%9E%A5%3A%0A%C2%B7%20%ED%8F%AC%EC%A7%80%EC%85%98%3A%0A%C2%B7%20%EB%A7%A4%EC%9E%A5%20%EC%BD%98%EC%85%89%ED%8A%B8%EC%99%80%20%EA%B7%9C%EB%AA%A8%28%EC%A2%8C%EC%84%9D%C2%B7%EC%A3%BC%EB%B0%A9%20%EC%9D%B8%EC%9B%90%29%3A%0A%C2%B7%20%EA%B7%BC%EB%AC%B4%20%ED%98%95%ED%83%9C%3A%0A%C2%B7%20%ED%9D%AC%EB%A7%9D%20%ED%95%A9%EB%A5%98%20%EC%8B%9C%EA%B8%B0%3A%0A"><i aria-hidden="true"></i>채용 문의</a></div>
@@ -750,7 +779,7 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
     </div>
     <div class="clist">
       <div><p class="mono" style="margin:0">Email</p><a href="mailto:choibyungg0.01g@gmail.com">choibyungg0.01g@gmail.com</a></div>
-      <div><p class="mono" style="margin:0">Instagram</p><a href="https://www.instagram.com/0.01g_/">@0.01g_</a></div>
+      <div><p class="mono" style="margin:0">Instagram</p><a href="https://www.instagram.com/gnalog_/">@gnalog_</a></div>
       <div><p class="mono" style="margin:0">Phone</p><a href="tel:+821085779333">+82 10 8577 9333</a></div>
     </div>
     <div class="colophon mono"><span>© 2026 Choi Byung Goo</span><span>0.01g Defines Taste</span></div>
