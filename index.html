@@ -274,6 +274,9 @@ body.reading .hero, body.reading main, body.reading #contact{display:none}
 .r-btn.ghost{background:transparent;color:var(--ink)}
 .r-btn:hover{background:#fff;color:var(--ink)}
 .r-btn.ghost:hover{background:var(--ink);color:#fff}
+.mailtoast{position:fixed;left:50%;bottom:28px;z-index:300;transform:translate(-50%,12px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;font-family:var(--sans);font-size:.9rem;line-height:1.6;letter-spacing:-.01em;padding:14px 22px;max-width:calc(100vw - 40px);text-align:center;transition:opacity .3s ease,transform .3s ease}
+.mailtoast.on{opacity:1;transform:translate(-50%,0)}
+.mailtoast b{font-weight:500;border-bottom:1px solid var(--accent)}
 .essay-link{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-family:var(--sans);font-weight:500;font-size:.95rem;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:3px}
 .essay-link i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
 @media (max-width:1000px){.r-body{grid-template-columns:1fr}.r-side{position:static}.r-text{max-width:none}.r-lead img{--lead-h:calc((100vw - 2 * clamp(20px,4vw,56px)) * 3 / 4)}}
@@ -746,9 +749,9 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
     <p class="mono" style="margin:0 0 24px">07 — Contact</p>
     <p class="big-c rv">오래 가는 주방을<br>함께 만들겠습니다. <em>— 0.01g</em></p>
     <div class="paths" role="list" aria-label="문의 목적별 연락">
-      <div class="path rv" role="listitem"><p class="mono pn">01 — 채용</p><h3>총괄 · 헤드셰프</h3><a class="essay-link" href="mailto:choibyungg0.01g@gmail.com?subject=%5B%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98%5D%20&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%B5%9C%EB%B3%91%EA%B5%AC%20%EC%85%B0%ED%94%84%EB%8B%98.%0A%0A%C2%B7%20%ED%9A%8C%EC%82%AC/%EB%A7%A4%EC%9E%A5%3A%0A%C2%B7%20%ED%8F%AC%EC%A7%80%EC%85%98%3A%0A%C2%B7%20%EB%A7%A4%EC%9E%A5%20%EC%BD%98%EC%85%89%ED%8A%B8%EC%99%80%20%EA%B7%9C%EB%AA%A8%28%EC%A2%8C%EC%84%9D%C2%B7%EC%A3%BC%EB%B0%A9%20%EC%9D%B8%EC%9B%90%29%3A%0A%C2%B7%20%EA%B7%BC%EB%AC%B4%20%ED%98%95%ED%83%9C%3A%0A%C2%B7%20%ED%9D%AC%EB%A7%9D%20%ED%95%A9%EB%A5%98%20%EC%8B%9C%EA%B8%B0%3A%0A"><i aria-hidden="true"></i>채용 문의</a></div>
-      <div class="path rv" role="listitem"><p class="mono pn">02 — 컨설팅</p><h3>F&B 오픈 · 메뉴 자문</h3><a class="essay-link" href="mailto:choibyungg0.01g@gmail.com?subject=%5B%EC%BB%A8%EC%84%A4%ED%8C%85%20%EB%AC%B8%EC%9D%98%5D%20&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%B5%9C%EB%B3%91%EA%B5%AC%20%EC%85%B0%ED%94%84%EB%8B%98.%0A%0A%C2%B7%20%EB%B8%8C%EB%9E%9C%EB%93%9C/%EB%A7%A4%EC%9E%A5%3A%0A%C2%B7%20%EC%83%81%EA%B6%8C%EA%B3%BC%20%EC%BD%98%EC%85%89%ED%8A%B8%3A%0A%C2%B7%20%ED%95%84%EC%9A%94%ED%95%9C%20%EB%B2%94%EC%9C%84%28%EB%A9%94%EB%89%B4%20%EA%B0%9C%EB%B0%9C%C2%B7%EC%A3%BC%EB%B0%A9%20%EC%84%A4%EA%B3%84%C2%B7%EB%A0%88%EC%8B%9C%ED%94%BC%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%93%B1%29%3A%0A%C2%B7%20%EC%98%A4%ED%94%88%20%EB%98%90%EB%8A%94%20%EC%A7%84%ED%96%89%20%EC%9D%BC%EC%A0%95%3A%0A%C2%B7%20%ED%98%84%EC%9E%AC%20%EB%A9%94%EB%89%B4%EC%99%80%20%EA%B3%A0%EB%AF%BC%3A%0A"><i aria-hidden="true"></i>컨설팅 문의</a></div>
-      <div class="path rv" role="listitem"><p class="mono pn">03 — 협업 · 행사</p><h3>VIP 다이닝 · 케이터링 · 클래스</h3><a class="essay-link" href="mailto:choibyungg0.01g@gmail.com?subject=%5B%ED%98%91%EC%97%85%C2%B7%ED%96%89%EC%82%AC%20%EB%AC%B8%EC%9D%98%5D%20&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%B5%9C%EB%B3%91%EA%B5%AC%20%EC%85%B0%ED%94%84%EB%8B%98.%0A%0A%C2%B7%20%ED%96%89%EC%82%AC/%ED%98%91%EC%97%85%20%EB%82%B4%EC%9A%A9%3A%0A%C2%B7%20%EB%82%A0%EC%A7%9C%EC%99%80%20%EC%9E%A5%EC%86%8C%3A%0A%C2%B7%20%EC%9D%B8%EC%9B%90%3A%0A%C2%B7%20%ED%98%95%EC%8B%9D%28%EC%BD%94%EC%8A%A4%C2%B7%EC%BC%80%EC%9D%B4%ED%84%B0%EB%A7%81%C2%B7%ED%81%B4%EB%9E%98%EC%8A%A4%20%EB%93%B1%29%3A%0A%C2%B7%20%EC%98%88%EC%82%B0%20%EB%B2%94%EC%9C%84%3A%0A"><i aria-hidden="true"></i>협업 · 행사 문의</a></div>
+      <div class="path rv" role="listitem"><p class="mono pn">01 — 채용</p><h3>총괄 · 헤드셰프</h3><a class="essay-link" href="https://docs.google.com/forms/d/e/1FAIpQLSc0dzOFJA5JRT32yMQlO8xeS1UGNu4MAzDfEukqdFci8oVpDg/viewform" target="_blank" rel="noopener"><i aria-hidden="true"></i>채용 문의</a></div>
+      <div class="path rv" role="listitem"><p class="mono pn">02 — 컨설팅</p><h3>F&B 오픈 · 메뉴 자문</h3><a class="essay-link" href="https://docs.google.com/forms/d/e/1FAIpQLSePdJ5VZ1nI0fz-TPQVCDeJCjk3g0n2IxGGRIUZeKjVfm3Y9A/viewform" target="_blank" rel="noopener"><i aria-hidden="true"></i>컨설팅 문의</a></div>
+      <div class="path rv" role="listitem"><p class="mono pn">03 — 협업 · 행사</p><h3>VIP 다이닝 · 케이터링 · 클래스</h3><a class="essay-link" href="https://docs.google.com/forms/d/e/1FAIpQLSd0RycyhJ42fR4RwjvjfqMWRvLaYiw-_BSxuo4aCnqMy3hXtg/viewform" target="_blank" rel="noopener"><i aria-hidden="true"></i>협업 · 행사 문의</a></div>
     </div>
     <div class="clist">
       <div><p class="mono" style="margin:0">Email</p><a href="mailto:choibyungg0.01g@gmail.com">choibyungg0.01g@gmail.com</a></div>
@@ -1130,6 +1133,23 @@ body.reading .bar .mid-read{display:inline;text-transform:none;letter-spacing:.0
     (function lp(){ cx+=(x-cx)*.3; cy+=(y-cy)*.3; cur.style.transform='translate('+cx+'px,'+cy+'px)'; requestAnimationFrame(lp); })();
   }
 })();
+
+  // Mail link fallback: copy the address if no mail app opens
+  (function(){
+    var ADDR='choibyungg0.01g@gmail.com', t=document.createElement('div'), tm;
+    t.className='mailtoast'; t.setAttribute('role','status'); t.setAttribute('aria-live','polite'); document.body.appendChild(t);
+    function say(copied){ t.innerHTML=(copied?'메일 주소를 복사했습니다':'메일 주소')+'<br><b>'+ADDR+'</b>'+(copied?'':'<br>직접 복사해 보내주세요'); t.classList.add('on'); clearTimeout(tm); tm=setTimeout(function(){ t.classList.remove('on'); },5200); }
+    document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
+      a.addEventListener('click',function(){
+        var left=false, off=function(){ left=true; };
+        addEventListener('blur',off,{once:true}); document.addEventListener('visibilitychange',off,{once:true});
+        setTimeout(function(){
+          if(left) return;
+          if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(ADDR).then(function(){ say(true); },function(){ say(false); }); } else say(false);
+        },1200);
+      });
+    });
+  })();
 </script>
 <script>
 (function(){
